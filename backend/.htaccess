@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(config|install|schema)\.(php|sql)$">
+  Require all denied
+</FilesMatch>
