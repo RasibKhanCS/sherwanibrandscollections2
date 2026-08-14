@@ -1,0 +1,4 @@
+node_modules/
+dist/
+backend/dev-data.json
+public/uploads/

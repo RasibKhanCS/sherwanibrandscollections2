@@ -1,8 +1,6 @@
 ﻿export const categories = [
-  { title: 'Ladies', subtitle: 'Lawn · Linen · Khaddar', image: 'images/ladies-editorial.png', filter: 'Ladies' },
-  { title: 'Gents', subtitle: 'Wash & Wear · Cotton', image: 'images/gents-editorial.png', filter: 'Gents' },
-  { title: 'Summer', subtitle: 'Light, breathable fabrics', image: 'images/fabric-sage.png', filter: 'Summer' },
-  { title: 'Winter', subtitle: 'Warm seasonal textures', image: 'images/fabric-gents.png', filter: 'Winter' },
+  { title: 'Women', subtitle: 'View all women suits', image: 'images/ladies-editorial.png', filter: 'Ladies' },
+  { title: 'Men', subtitle: 'View all men suits', image: 'images/gents-editorial.png', filter: 'Gents' },
 ]
 
 const ladiesColours = [
